@@ -1,0 +1,24 @@
+# Power BI Dashboard Template
+# This is a placeholder file - in a real scenario, this would be a .pbix file
+# containing the actual Power BI dashboard with visualizations
+
+# To create the actual Power BI dashboard:
+# 1. Open Power BI Desktop
+# 2. Import the CSV files from the powerbi folder
+# 3. Create the visualizations as described in PowerBI_Setup_Instructions.md
+# 4. Save as Parcel_Cost_Optimization_Dashboard.pbix
+
+# Key Dashboard Components:
+# - Executive Summary page with KPIs
+# - Carrier Analysis page with cost comparisons
+# - Regional Analysis page with geographic insights
+# - Cost Optimization page with recommendations
+# - Time Analysis page with trends
+
+# The dashboard should include:
+# - Interactive filters
+# - Drill-through capabilities
+# - Responsive design
+# - Professional color scheme
+# - Clear data labels and tooltips
+
